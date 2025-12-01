@@ -1,0 +1,10 @@
+build/
+cmake-build-debug/
+
+*.exe
+*.o
+
+expenses.txt
+
+.DS_Store
+.vscode/
